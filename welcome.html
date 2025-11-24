@@ -1,0 +1,28 @@
+game web <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome to Tic Tac Toe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div id="welcome">
+        <h1>Welcome to my game<br>Tic Tac Toe</h1>
+        <p>Team Members:</p>
+        <ul>
+            <li style="text-align: left;">SHREYA MOHANTY (BWU/BTA/24/559)</li>
+            <li style="text-align: left;">SHIVAM KUMAR SINGH (BWU/BTA/24/581)</li>
+            <li style="text-align: left;">ANUBHAV SINHA  (BWU/BTA/24/571)</li>
+            <li style="text-align: left;">RAKESH PAUL (BWU/BTA/24/767)</li>
+        </ul>
+        <h2>Want to play this game?</h2>
+        <div id="play-options">
+            <button id="yes">Yes</button>
+            <button id="no">No</button>
+        </div>
+        <div id="no-message" style="display: none;">Maybe next time!</div>
+    </div>
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tic Tac Toe</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <h1>Tic Tac Toe</h1>
+    <div id="scoreboard">
+        <div>X Wins: {{ scores.X }}</div>
+        <div>O Wins: {{ scores.O }}</div>
+        <div>Draws: {{ scores.draws }}</div>
+    </div>
+    <div id="board">
+        {% for i in range(3) %}
+        <div class="row">
+            {% for j in range(3) %}
+            <div class="cell" data-row="{{ i }}" data-col="{{ j }}"></div>
+            {% endfor %}
+        </div>
+        {% endfor %}
+    </div>
+    <div id="status"></div>
+    <button id="reset">Reset Game</button>
+    <script id="initial-state" type="application/json">{{ initial_state | tojson }}</script>
+    <script src="{{ url_for('static', filename='js/game.js') }}"></script>
+</body>
+</html>
